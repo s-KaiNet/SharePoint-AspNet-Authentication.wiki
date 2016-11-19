@@ -22,7 +22,7 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
  10. Under `SPAddinOwin.Sample.QueryString/Web.config`, under `connectionStrings` update `AddInContext` to point to your local SQL Server. No need to create database, Entity Framework will do that on start. 
  11. Change active solution configuration to `SP.Online`:  
 
-     ![vs config](../../img/vs_config.png)
+     ![vs config](img/vs_config.png)
 
  12. Right click on `Web/SPAddinOwin.Sample.QueryString` -> Set as Start up project.
  13. Inside Visual Studio Press F5 (or deploy to IIS and run from there)

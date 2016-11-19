@@ -22,7 +22,7 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
  10. Under `SPAddinOwin.Sample.UrlPath/Web.config`, under `connectionStrings` update `AddInContext` to point to your local SQL Server. No need to create database, Entity Framework will do that on start. 
  11. Change active solution configuration to `SP.Onprem.IISExpress` (or `SP.Onprem.IIS` for IIS deployments):  
 
-     ![vs config](../../img/vs_config2.png)
+     ![vs config](img/vs_config2.png)
  12. Onpremise sample version uses intergrated windows user authentication, that's why we need to enable windows authentication using `web.config`. Modifications applied automatically as part of build transform, but we need to enable overwrite IIS configurations.   
 
      For IIS Express:   
@@ -36,7 +36,7 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
       For IIS:
        - Open IIS Manager. Select the server node, then Feature Delegation. Set Authentication - Windows to Read/Write:   
 
-         ![](../../img/iis.png)  
+         ![](img/iis.png)  
        Alternatively (prefered) you under your IIS web site you can create virtual path `signin-spaddin` and enable windows authentication for that path. 
  12. Right click on `Web/SPAddinOwin.Sample.UrlPath` -> Set as Start up project.
  13. Inside Visual Studio Press F5 (or deploy to IIS and run from there)
