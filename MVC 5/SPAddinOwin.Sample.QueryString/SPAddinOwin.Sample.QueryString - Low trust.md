@@ -19,7 +19,6 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
  7. Right click on `SPAddinOwin.SharePoint.QueryString` -> Deploy. Wait for the add-in to be deployed. After deployment your browser will be launch with the add-in trust page. Click on "Trust it" and you will be redirected to your app. For now it doesn't work, because we didn't configured web application yet, so it's ok. Now we need to update properties for corresponding web application and run it.
  8. Rename `Web/SPAddinOwin.Sample.QueryString/config/Web.SP.Online.sample.config` to `Web.SP.Online.config`. 
  9. Inside `Web.SP.Online.config` update `ClientId` and `ClientSecret` from step `#3`.
- 10. Under `SPAddinOwin.Sample.QueryString/Web.config`, under `connectionStrings` update `AddInContext` to point to your local SQL Server. No need to create database, Entity Framework will do that on start. 
  11. Change active solution configuration to `SP.Online`:  
 
      ![vs config](img/vs_config.png)

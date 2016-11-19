@@ -19,7 +19,6 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
  7. Right click on `SPAddinOwin.SharePoint.QueryString` -> Deploy. Wait for the add-in to be deployed. After deployment your browser will be launch with the add-in trust page. Click on "Trust it" and you will be redirected to your app. For now it doesn't work, because we didn't configured web application yet, so it's ok. Now we need to update properties for corresponding web application and run it.
  8. Rename `Web/SPAddinOwin.Sample.QueryString/config/Web.SP.Onprem.IISExpress.sample.config` to `Web.SP.Onprem.IISExpress.config`. For IIS deployment, rename corresponding `Web.SP.Onprem.IIS.sample.config`.
  9. Inside `Web.SP.Onprem.IISExpress.config` (`Web.SP.Onprem.IIS.config`) update `ClientId`from step `#3`, `ClientSigningCertificatePath`, `ClientSigningCertificatePassword`, `IssuerId` from your app configuration.
- 10. Under `SPAddinOwin.Sample.QueryString/Web.config`, under `connectionStrings` update `AddInContext` to point to your local SQL Server. No need to create database, Entity Framework will do that on start. 
  11. Change active solution configuration to `SP.Onprem.IISExpress` (or `SP.Onprem.IIS` for IIS deployments):  
 
      ![vs config](img/vs_config2.png)
