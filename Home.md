@@ -22,4 +22,4 @@ Url path (`my-host-web`) is mapped to SPHostUrl inside database.
 
 ### `SPAddinOwin.Sample.QueryString`  
 
-This project uses query string in order maintaing host url. 
+This project uses query string in order to maintaing host url. 
