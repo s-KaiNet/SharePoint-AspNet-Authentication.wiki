@@ -6,7 +6,7 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
  1. Open SharePoint app registration page, `https://sharepoint/sites/dev/_layouts/15/appregnew.aspx`
  2. Click on 'Generate' for Client id and Client Secret.  
  For Title enter `SPAddinOwin.Sample.QueryString`.  
- For App Domain enter `localhost:44397` if you are going to deploy using IIS Express (F5 from visual studio). If you want to deploy it on full IIS, enter domain from IIS web site you are created (or going to create).   
+ For App Domain enter `localhost:44398` if you are going to deploy using IIS Express (F5 from visual studio). If you want to deploy it on full IIS, enter domain from IIS web site you are created (or going to create).   
  For Redirect URI enter any url, for example `https://some.url`  
  Click on "Create".
  3. Save generated Client Id and Client Secret. 
@@ -39,6 +39,6 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
        Alternatively (prefered) you under your IIS web site you can create virtual path `signin-spaddin` and enable windows authentication for that path. 
  12. Right click on `Web/SPAddinOwin.Sample.QueryString` -> Set as Start up project.
  13. Inside Visual Studio Press F5 (or deploy to IIS and run from there)
- 14. You will have an exception `Unable to determine host url`. That's ok, since we are not in SharePoint context. For you project you can add more meaningfull UI. 
+ 14. You will get an exception `Unable to determine host url`. That's ok, since we are not in SharePoint context. For you project you can add more meaningful exception UI. 
  15. On SharePoint site, `https://sharepoint/sites/dev` go to All site contents and click on your app. 
  16. Your app should be loaded. Explore different functions using top menu. Also database `SPAddin` should be created. 

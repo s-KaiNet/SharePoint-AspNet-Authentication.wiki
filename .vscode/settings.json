@@ -4,5 +4,6 @@
     "editor.tabSize": 2,
     "editor.wrappingColumn": 5000,
     "files.autoSave": "afterDelay",
-    "files.autoSaveDelay": 500
+    "files.autoSaveDelay": 500,
+    "editor.wordWrap": true
 }

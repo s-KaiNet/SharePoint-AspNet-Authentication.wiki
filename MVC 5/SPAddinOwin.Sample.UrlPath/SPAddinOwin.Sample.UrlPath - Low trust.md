@@ -26,6 +26,6 @@ This wiki page describes configuration required in order to run `SPAddinOwin.Sam
 
  12. Right click on `Web/SPAddinOwin.Sample.UrlPath` -> Set as Start up project.
  13. Inside Visual Studio Press F5 (or deploy to IIS and run from there)
- 14. You will have an exception `Unable to determine host url`. That's ok, since we are not in SharePoint context. For you project you can add more meaningfull UI. 
+ 14. You will get an exception `Unable to determine host url`. That's ok, since we are not in SharePoint context. For you project you can add more meaningful exception UI. 
  15. On SharePoint site, `https://contoso.sharepoint.com/sites/dev` go to All site contents and click on your app. 
  16. Your app should be loaded. Explorer different functions using top menu. Also database `SPAddin` should be created. 
